@@ -525,3 +525,479 @@ Problem name: Beginner
 Best fitness: -0.1201814059
 Execution time: 15.30 seconds
 ============================================================
+
+============================================================
+Date: 2026-12-02 20:16:27
+Problem: Intermediate
+Population size: 50
+Generations: 50
+Crossover probability: 0.9
+Mutation probability: 0.25
+Mutation sigma: 0.1
+Tournament size: 3
+Elitism: 1
+Search scale: 0.4
+Seed: 42
+Problem name: Intermediate
+Best fitness: -0.2052349792
+Execution time: 11.28 seconds
+============================================================
+
+============================================================
+Date: 2026-12-02 20:18:03
+Problem: Intermediate
+Population size: 50
+Generations: 50
+Crossover probability: 0.9
+Mutation probability: 0.25
+Mutation sigma: 0.1
+Tournament size: 3
+Elitism: 1
+Search scale: 0.4
+Seed: 1
+Problem name: Intermediate
+Best fitness: -0.1861986913
+Execution time: 10.45 seconds
+============================================================
+
+============================================================
+Date: 2026-12-02 20:18:28
+Problem: Intermediate
+Population size: 50
+Generations: 50
+Crossover probability: 0.9
+Mutation probability: 0.25
+Mutation sigma: 0.1
+Tournament size: 3
+Elitism: 1
+Search scale: 0.4
+Seed: 10
+Problem name: Intermediate
+Best fitness: -0.1838191553
+Execution time: 11.06 seconds
+============================================================
+
+============================================================
+Date: 2026-12-02 20:18:59
+Problem: Intermediate
+Population size: 50
+Generations: 50
+Crossover probability: 0.9
+Mutation probability: 0.25
+Mutation sigma: 0.1
+Tournament size: 3
+Elitism: 1
+Search scale: 0.4
+Seed: 25
+Problem name: Intermediate
+Best fitness: -0.1861986913
+Execution time: 11.08 seconds
+============================================================
+
+============================================================
+Date: 2026-12-02 20:19:28
+Problem: Intermediate
+Population size: 50
+Generations: 50
+Crossover probability: 0.9
+Mutation probability: 0.25
+Mutation sigma: 0.1
+Tournament size: 3
+Elitism: 1
+Search scale: 0.4
+Seed: 100
+Problem name: Intermediate
+Best fitness: -0.1659726353
+Execution time: 11.84 seconds
+============================================================
+
+============================================================
+Date: 2026-12-02 20:21:30
+Problem: Intermediate
+Population size: 50
+Generations: 50
+Crossover probability: 0.9
+Mutation probability: 0.25
+Mutation sigma: 0.1
+Tournament size: 3
+Elitism: 1
+Search scale: 0.5
+Seed: 42
+Problem name: Intermediate
+Best fitness: -0.2171326591
+Execution time: 11.62 seconds
+============================================================
+
+============================================================
+Date: 2026-12-02 20:22:27
+Problem: Intermediate
+Population size: 50
+Generations: 50
+Crossover probability: 0.9
+Mutation probability: 0.25
+Mutation sigma: 0.1
+Tournament size: 3
+Elitism: 1
+Search scale: 0.6
+Seed: 42
+Problem name: Intermediate
+Best fitness: -0.1552647234
+Execution time: 11.78 seconds
+============================================================
+
+============================================================
+Date: 2026-12-02 20:23:24
+Problem: Intermediate
+Population size: 50
+Generations: 50
+Crossover probability: 0.9
+Mutation probability: 0.25
+Mutation sigma: 0.1
+Tournament size: 3
+Elitism: 1
+Search scale: 0.45
+Seed: 42
+Problem name: Intermediate
+Best fitness: -0.1850089233
+Execution time: 12.36 seconds
+============================================================
+
+============================================================
+Date: 2026-12-02 20:25:52
+Problem: Intermediate
+Population size: 50
+Generations: 50
+Crossover probability: 0.9
+Mutation probability: 0.15
+Mutation sigma: 0.1
+Tournament size: 3
+Elitism: 1
+Search scale: 0.5
+Seed: 42
+Problem name: Intermediate
+Best fitness: -0.1897679952
+Execution time: 11.64 seconds
+============================================================
+
+============================================================
+Date: 2026-12-02 20:26:19
+Problem: Intermediate
+Population size: 50
+Generations: 50
+Crossover probability: 0.9
+Mutation probability: 0.2
+Mutation sigma: 0.1
+Tournament size: 3
+Elitism: 1
+Search scale: 0.5
+Seed: 42
+Problem name: Intermediate
+Best fitness: -0.2088042832
+Execution time: 11.53 seconds
+============================================================
+
+============================================================
+Date: 2026-12-02 20:26:44
+Problem: Intermediate
+Population size: 50
+Generations: 50
+Crossover probability: 0.9
+Mutation probability: 0.3
+Mutation sigma: 0.1
+Tournament size: 3
+Elitism: 1
+Search scale: 0.5
+Seed: 42
+Problem name: Intermediate
+Best fitness: -0.1766805473
+Execution time: 11.40 seconds
+============================================================
+
+============================================================
+Date: 2026-12-02 20:29:53
+Problem: Intermediate
+Population size: 50
+Generations: 50
+Crossover probability: 0.9
+Mutation probability: 0.25
+Mutation sigma: 0.05
+Tournament size: 3
+Elitism: 1
+Search scale: 0.5
+Seed: 42
+Problem name: Intermediate
+Best fitness: -0.2373587151
+Execution time: 13.65 seconds
+============================================================
+
+============================================================
+Date: 2026-12-02 20:30:22
+Problem: Intermediate
+Population size: 50
+Generations: 50
+Crossover probability: 0.9
+Mutation probability: 0.25
+Mutation sigma: 0.15
+Tournament size: 3
+Elitism: 1
+Search scale: 0.5
+Seed: 42
+Problem name: Intermediate
+Best fitness: -0.1493158834
+Execution time: 16.52 seconds
+============================================================
+
+============================================================
+Date: 2026-12-02 20:38:25
+Problem: Intermediate
+Population size: 30
+Generations: 50
+Crossover probability: 0.9
+Mutation probability: 0.25
+Mutation sigma: 0.05
+Tournament size: 3
+Elitism: 1
+Search scale: 0.5
+Seed: 42
+Problem name: Intermediate
+Best fitness: -0.1826293873
+Execution time: 7.67 seconds
+============================================================
+
+============================================================
+Date: 2026-12-02 20:39:01
+Problem: Intermediate
+Population size: 75
+Generations: 50
+Crossover probability: 0.9
+Mutation probability: 0.25
+Mutation sigma: 0.05
+Tournament size: 3
+Elitism: 1
+Search scale: 0.5
+Seed: 42
+Problem name: Intermediate
+Best fitness: -0.2016656752
+Execution time: 17.91 seconds
+============================================================
+
+============================================================
+Date: 2026-12-02 20:39:35
+Problem: Intermediate
+Population size: 100
+Generations: 50
+Crossover probability: 0.9
+Mutation probability: 0.25
+Mutation sigma: 0.05
+Tournament size: 3
+Elitism: 1
+Search scale: 0.5
+Seed: 42
+Problem name: Intermediate
+Best fitness: -0.1945270672
+Execution time: 20.52 seconds
+============================================================
+
+============================================================
+Date: 2026-12-02 20:40:21
+Problem: Intermediate
+Population size: 50
+Generations: 25
+Crossover probability: 0.9
+Mutation probability: 0.25
+Mutation sigma: 0.05
+Tournament size: 3
+Elitism: 1
+Search scale: 0.5
+Seed: 42
+Problem name: Intermediate
+Best fitness: -0.2040452112
+Execution time: 6.45 seconds
+============================================================
+
+============================================================
+Date: 2026-12-02 20:40:54
+Problem: Intermediate
+Population size: 50
+Generations: 75
+Crossover probability: 0.9
+Mutation probability: 0.25
+Mutation sigma: 0.05
+Tournament size: 3
+Elitism: 1
+Search scale: 0.5
+Seed: 42
+Problem name: Intermediate
+Best fitness: -0.2409280190
+Execution time: 18.85 seconds
+============================================================
+
+============================================================
+Date: 2026-12-02 20:41:27
+Problem: Intermediate
+Population size: 50
+Generations: 100
+Crossover probability: 0.9
+Mutation probability: 0.25
+Mutation sigma: 0.05
+Tournament size: 3
+Elitism: 1
+Search scale: 0.5
+Seed: 42
+Problem name: Intermediate
+Best fitness: -0.2468768590
+Execution time: 20.74 seconds
+============================================================
+
+============================================================
+Date: 2026-12-02 20:47:34
+Problem: Intermediate
+Population size: 50
+Generations: 100
+Crossover probability: 0.9
+Mutation probability: 0.25
+Mutation sigma: 0.05
+Tournament size: 2
+Elitism: 1
+Search scale: 0.5
+Seed: 42
+Problem name: Intermediate
+Best fitness: -0.2052349792
+Execution time: 21.15 seconds
+============================================================
+
+============================================================
+Date: 2026-12-02 20:48:11
+Problem: Intermediate
+Population size: 50
+Generations: 100
+Crossover probability: 0.9
+Mutation probability: 0.25
+Mutation sigma: 0.05
+Tournament size: 4
+Elitism: 1
+Search scale: 0.5
+Seed: 42
+Problem name: Intermediate
+Best fitness: -0.2659131469
+Execution time: 22.58 seconds
+============================================================
+
+============================================================
+Date: 2026-12-02 20:48:50
+Problem: Intermediate
+Population size: 50
+Generations: 100
+Crossover probability: 0.9
+Mutation probability: 0.25
+Mutation sigma: 0.05
+Tournament size: 5
+Elitism: 1
+Search scale: 0.5
+Seed: 42
+Problem name: Intermediate
+Best fitness: -0.2730517549
+Execution time: 22.81 seconds
+============================================================
+
+============================================================
+Date: 2026-12-02 20:49:45
+Problem: Intermediate
+Population size: 50
+Generations: 100
+Crossover probability: 0.9
+Mutation probability: 0.25
+Mutation sigma: 0.05
+Tournament size: 5
+Elitism: 0
+Search scale: 0.5
+Seed: 42
+Problem name: Intermediate
+Best fitness: -0.2587745390
+Execution time: 23.73 seconds
+============================================================
+
+============================================================
+Date: 2026-12-02 20:50:20
+Problem: Intermediate
+Population size: 50
+Generations: 100
+Crossover probability: 0.9
+Mutation probability: 0.25
+Mutation sigma: 0.05
+Tournament size: 5
+Elitism: 2
+Search scale: 0.5
+Seed: 42
+Problem name: Intermediate
+Best fitness: -0.2373587151
+Execution time: 22.05 seconds
+============================================================
+
+============================================================
+Date: 2026-12-02 20:51:05
+Problem: Intermediate
+Population size: 50
+Generations: 100
+Crossover probability: 0.7
+Mutation probability: 0.25
+Mutation sigma: 0.05
+Tournament size: 5
+Elitism: 1
+Search scale: 0.5
+Seed: 42
+Problem name: Intermediate
+Best fitness: -0.2266508031
+Execution time: 21.87 seconds
+============================================================
+
+============================================================
+Date: 2026-12-02 20:51:44
+Problem: Intermediate
+Population size: 50
+Generations: 100
+Crossover probability: 0.8
+Mutation probability: 0.25
+Mutation sigma: 0.05
+Tournament size: 5
+Elitism: 1
+Search scale: 0.5
+Seed: 42
+Problem name: Intermediate
+Best fitness: -0.2563950030
+Execution time: 22.57 seconds
+============================================================
+
+============================================================
+Date: 2026-12-02 20:52:22
+Problem: Intermediate
+Population size: 50
+Generations: 100
+Crossover probability: 1.0
+Mutation probability: 0.25
+Mutation sigma: 0.05
+Tournament size: 5
+Elitism: 1
+Search scale: 0.5
+Seed: 42
+Problem name: Intermediate
+Best fitness: -0.2932778108
+Execution time: 26.92 seconds
+============================================================
+
+============================================================
+Date: 2026-12-02 20:52:57
+Problem: Intermediate
+Population size: 50
+Generations: 100
+Crossover probability: 1.1
+Mutation probability: 0.25
+Mutation sigma: 0.05
+Tournament size: 5
+Elitism: 1
+Search scale: 0.5
+Seed: 42
+Problem name: Intermediate
+Best fitness: -0.2932778108
+Execution time: 23.63 seconds
+============================================================

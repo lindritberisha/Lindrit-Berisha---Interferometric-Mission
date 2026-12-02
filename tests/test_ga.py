@@ -14,7 +14,36 @@ import numpy as np
 
 print("TEST 1: Krijimi i evaluatorit")
 
-udp = create_problem("beginner", verbose=False)
+LEVEL = "intermediate"
+
+GA_CONFIGS = {
+    "beginner": {
+        "pop_size": 50,
+        "generations": 50,
+        "crossover_prob": 0.9,
+        "mutation_prob": 0.25,
+        "mutation_sigma": 0.10,
+        "tournament_size": 3,
+        "elitism": 1,
+        "search_scale": 0.4,
+        "seed": 42
+    },
+
+    "intermediate": {
+        "pop_size": 50,
+        "generations": 100,
+        "crossover_prob": 1.0,
+        "mutation_prob": 0.25,
+        "mutation_sigma": 0.05,
+        "tournament_size": 5,
+        "elitism": 1,
+        "search_scale": 0.5,
+        "seed": 42
+    }
+}
+
+config = GA_CONFIGS[LEVEL]
+udp = create_problem(LEVEL, verbose=False)
 
 lower, upper = udp.get_bounds()
 
@@ -28,7 +57,9 @@ population = initialize_population(
 )
 
 print("Population shape:", population.shape)
-assert population.shape == (10, 30)
+
+dimension = len(udp.get_bounds()[0])
+assert population.shape == (10, dimension)
 
 print("\nTEST 3: Kontrollimi i sateliteve pas propagimit")
 
@@ -83,7 +114,7 @@ best_individual, best_fitness = get_best_individual(
 )
 
 print("Best fitness:", best_fitness)
-assert best_individual.shape == (30,)
+assert best_individual.shape == (dimension,)
 
 
 print("\nTEST 7: Tournament Selection")
@@ -97,7 +128,7 @@ parent = tournament_selection(
     rng=rng
 )
 
-assert parent.shape == (30,)
+assert parent.shape == (dimension,)
 assert any(np.array_equal(parent, ind) for ind in population)
 
 print("Tournament Selection: OK")
@@ -115,8 +146,8 @@ child1, child2 = arithmetic_crossover(
     rng=rng
 )
 
-assert child1.shape == (30,)
-assert child2.shape == (30,)
+assert child1.shape == (dimension,)
+assert child2.shape == (dimension,)
 
 assert np.allclose(child1 + child2, parent1 + parent2)
 
@@ -134,7 +165,7 @@ mutated = gaussian_mutation(
     rng=rng
 )
 
-assert mutated.shape == (30,)
+assert mutated.shape == (dimension,)
 assert np.all(mutated >= np.maximum(lower, -0.1))
 assert np.all(mutated <= np.minimum(upper, 0.1))
 
@@ -143,26 +174,18 @@ print("Mutation: OK")
 
 print("\nTEST 10: Run Genetic Algorithm")
 
-generations=50
+generations=100
 best_solution, best_fitness, history = run_ga(
     udp,
-    pop_size=50,
-    generations=generations,
-    crossover_prob=0.9,
-    mutation_prob=0.25,
-    mutation_sigma=0.10,
-    tournament_size=3,
-    elitism=1,
-    search_scale=0.4,
-    seed=42,
-    problem_name="Beginner"
+    **config,
+    problem_name=LEVEL.capitalize()
 )
 
 print("Best fitness:", best_fitness)
 print("Solution dimension:", len(best_solution))
 print("History length:", len(history))
 
-assert len(best_solution) == 30
+assert len(best_solution) == dimension
 assert np.isfinite(best_fitness)
 assert len(history) == generations + 1
 assert all(
