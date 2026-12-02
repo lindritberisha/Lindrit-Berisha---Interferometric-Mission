@@ -121,3 +121,116 @@ def gaussian_mutation(
     mutated = np.clip(mutated, lower_bounds, upper_bounds)
 
     return mutated
+
+
+def run_ga(
+    udp,
+    pop_size=20,
+    generations=10,
+    crossover_prob=0.9,
+    mutation_prob=0.15,
+    mutation_sigma=0.05,
+    tournament_size=3,
+    elitism=1,
+    search_scale=0.1,
+    seed=None
+):
+    if pop_size < 2:
+        raise ValueError("pop_size duhet te jete se paku 2.")
+    if generations < 1:
+        raise ValueError("generations duhet te jete se paku 1.")
+    if not 1 <= tournament_size <= pop_size:
+        raise ValueError("tournament_size duhet te jete nga 1 deri ne pop_size.")
+    if not 0 <= elitism < pop_size:
+        raise ValueError("elitism duhet te jete nga 0 deri ne pop_size-1.")
+    if search_scale <= 0:
+        raise ValueError("search_scale duhet te jete pozitiv.")
+
+    rng = np.random.default_rng(seed)
+
+    # Kufijte zyrtare te evaluatorit
+    lower_bounds, upper_bounds = udp.get_bounds()
+    lower_bounds = np.asarray(lower_bounds, dtype=float)
+    upper_bounds = np.asarray(upper_bounds, dtype=float)
+
+    # Zona fillestare e kerkimit
+    search_lower = np.maximum(lower_bounds, -search_scale)
+    search_upper = np.minimum(upper_bounds, search_scale)
+
+    # Krijimi dhe vleresimi i popullates fillestare
+    population = initialize_population(
+        search_lower, search_upper, pop_size, seed=seed
+    )
+    fitness_values = evaluate_population(udp, population)
+
+    best_individual, best_fitness = get_best_individual(
+        population, fitness_values
+    )
+
+    history = [best_fitness]
+
+    for generation in range(generations):
+        # Renditja sipas fitness-it (me i vogli eshte me i miri)
+        sorted_indices = np.argsort(fitness_values)
+
+        new_population = []
+
+        # Elitizmi: ruajme individet me te mire
+        for index in sorted_indices[:elitism]:
+            new_population.append(population[index].copy())
+
+        # Gjenerimi i popullates se re
+        while len(new_population) < pop_size:
+            parent1 = tournament_selection(
+                population, fitness_values, tournament_size, rng
+            )
+            parent2 = tournament_selection(
+                population, fitness_values, tournament_size, rng
+            )
+
+            child1, child2 = arithmetic_crossover(
+                parent1, parent2, crossover_prob, rng
+            )
+
+            child1 = gaussian_mutation(
+                child1,
+                search_lower,
+                search_upper,
+                mutation_prob,
+                mutation_sigma,
+                rng
+            )
+
+            new_population.append(child1)
+
+            if len(new_population) < pop_size:
+                child2 = gaussian_mutation(
+                    child2,
+                    search_lower,
+                    search_upper,
+                    mutation_prob,
+                    mutation_sigma,
+                    rng
+                )
+                new_population.append(child2)
+
+        population = np.array(new_population)
+        fitness_values = evaluate_population(udp, population)
+
+        generation_best, generation_fitness = get_best_individual(
+            population, fitness_values
+        )
+
+        # Ruajme zgjidhjen me te mire te gjetur deri tani
+        if generation_fitness < best_fitness:
+            best_individual = generation_best.copy()
+            best_fitness = generation_fitness
+
+        history.append(best_fitness)
+
+        print(
+            f"Generation {generation + 1}/{generations} | "
+            f"Best fitness: {best_fitness:.10f}"
+        )
+
+    return best_individual, best_fitness, history

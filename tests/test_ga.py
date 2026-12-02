@@ -5,7 +5,8 @@ from src.optimization.solver_ga import (
     get_best_individual,
     tournament_selection,
     arithmetic_crossover,
-    gaussian_mutation
+    gaussian_mutation,
+    run_ga
 )
 import numpy as np
 
@@ -139,4 +140,33 @@ assert np.all(mutated <= np.minimum(upper, 0.1))
 print("Mutation: OK")
 
 
+print("\nTEST 10: Run Genetic Algorithm")
+
+best_solution, best_fitness, history = run_ga(
+    udp,
+    pop_size=10,
+    generations=10,
+    crossover_prob=0.9,
+    mutation_prob=0.15,
+    mutation_sigma=0.05,
+    tournament_size=3,
+    elitism=1,
+    search_scale=0.1,
+    seed=42
+)
+
+print("Best fitness:", best_fitness)
+print("Solution dimension:", len(best_solution))
+print("History length:", len(history))
+
+assert len(best_solution) == 30
+assert np.isfinite(best_fitness)
+assert len(history) == 11
+assert all(
+    history[i + 1] <= history[i]
+    for i in range(len(history) - 1)
+)
+
+print("Run GA: OK")
 print("\nTE GJITHA TESTET KALUAN!")
+
