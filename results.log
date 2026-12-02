@@ -1,0 +1,527 @@
+
+============================================================
+Date: 2026-12-02 17:09:58
+Problem: Beginner
+Population size: 50
+Generations: 50
+Crossover probability: 0.9
+Mutation probability: 0.25
+Mutation sigma: 0.1
+Tournament size: 3
+Elitism: 1
+Search scale: 0.4
+Seed: 42
+Problem name: Beginner
+Best fitness: -0.1201814059
+Execution time: 9.49 seconds
+============================================================
+
+============================================================
+Date: 2026-12-02 17:11:36
+Problem: Beginner
+Population size: 50
+Generations: 50
+Crossover probability: 0.9
+Mutation probability: 0.25
+Mutation sigma: 0.1
+Tournament size: 3
+Elitism: 1
+Search scale: 0.4
+Seed: 1
+Problem name: Beginner
+Best fitness: -0.1020408163
+Execution time: 7.29 seconds
+============================================================
+
+============================================================
+Date: 2026-12-02 17:12:02
+Problem: Beginner
+Population size: 50
+Generations: 50
+Crossover probability: 0.9
+Mutation probability: 0.25
+Mutation sigma: 0.1
+Tournament size: 3
+Elitism: 1
+Search scale: 0.4
+Seed: 10
+Problem name: Beginner
+Best fitness: -0.0884353741
+Execution time: 10.64 seconds
+============================================================
+
+============================================================
+Date: 2026-12-02 17:12:26
+Problem: Beginner
+Population size: 50
+Generations: 50
+Crossover probability: 0.9
+Mutation probability: 0.25
+Mutation sigma: 0.1
+Tournament size: 3
+Elitism: 1
+Search scale: 0.4
+Seed: 25
+Problem name: Beginner
+Best fitness: -0.1020408163
+Execution time: 9.87 seconds
+============================================================
+
+============================================================
+Date: 2026-12-02 17:12:48
+Problem: Beginner
+Population size: 50
+Generations: 50
+Crossover probability: 0.9
+Mutation probability: 0.25
+Mutation sigma: 0.1
+Tournament size: 3
+Elitism: 1
+Search scale: 0.4
+Seed: 100
+Problem name: Beginner
+Best fitness: -0.1111111111
+Execution time: 8.73 seconds
+============================================================
+
+============================================================
+Date: 2026-12-02 17:14:30
+Problem: Beginner
+Population size: 50
+Generations: 50
+Crossover probability: 0.9
+Mutation probability: 0.15
+Mutation sigma: 0.1
+Tournament size: 3
+Elitism: 1
+Search scale: 0.4
+Seed: 42
+Problem name: Beginner
+Best fitness: -0.1065759637
+Execution time: 13.00 seconds
+============================================================
+
+============================================================
+Date: 2026-12-02 17:15:05
+Problem: Beginner
+Population size: 50
+Generations: 50
+Crossover probability: 0.9
+Mutation probability: 0.2
+Mutation sigma: 0.1
+Tournament size: 3
+Elitism: 1
+Search scale: 0.4
+Seed: 42
+Problem name: Beginner
+Best fitness: -0.1201814059
+Execution time: 8.65 seconds
+============================================================
+
+============================================================
+Date: 2026-12-02 17:15:34
+Problem: Beginner
+Population size: 50
+Generations: 50
+Crossover probability: 0.9
+Mutation probability: 0.3
+Mutation sigma: 0.1
+Tournament size: 3
+Elitism: 1
+Search scale: 0.4
+Seed: 42
+Problem name: Beginner
+Best fitness: -0.0975056689
+Execution time: 8.61 seconds
+============================================================
+
+============================================================
+Date: 2026-12-02 17:17:30
+Problem: Beginner
+Population size: 50
+Generations: 50
+Crossover probability: 0.9
+Mutation probability: 0.3
+Mutation sigma: 0.05
+Tournament size: 3
+Elitism: 1
+Search scale: 0.4
+Seed: 42
+Problem name: Beginner
+Best fitness: -0.0884353741
+Execution time: 8.69 seconds
+============================================================
+
+============================================================
+Date: 2026-12-02 17:17:56
+Problem: Beginner
+Population size: 50
+Generations: 50
+Crossover probability: 0.9
+Mutation probability: 0.3
+Mutation sigma: 0.15
+Tournament size: 3
+Elitism: 1
+Search scale: 0.4
+Seed: 42
+Problem name: Beginner
+Best fitness: -0.0793650794
+Execution time: 8.25 seconds
+============================================================
+
+============================================================
+Date: 2026-12-02 17:18:33
+Problem: Beginner
+Population size: 50
+Generations: 50
+Crossover probability: 0.9
+Mutation probability: 0.3
+Mutation sigma: 0.2
+Tournament size: 3
+Elitism: 1
+Search scale: 0.4
+Seed: 42
+Problem name: Beginner
+Best fitness: -0.0793650794
+Execution time: 9.15 seconds
+============================================================
+
+============================================================
+Date: 2026-12-02 17:19:52
+Problem: Beginner
+Population size: 50
+Generations: 50
+Crossover probability: 0.9
+Mutation probability: 0.25
+Mutation sigma: 0.2
+Tournament size: 3
+Elitism: 1
+Search scale: 0.4
+Seed: 42
+Problem name: Beginner
+Best fitness: -0.0884353741
+Execution time: 7.57 seconds
+============================================================
+
+============================================================
+Date: 2026-12-02 17:20:17
+Problem: Beginner
+Population size: 50
+Generations: 50
+Crossover probability: 0.9
+Mutation probability: 0.25
+Mutation sigma: 0.05
+Tournament size: 3
+Elitism: 1
+Search scale: 0.4
+Seed: 42
+Problem name: Beginner
+Best fitness: -0.1020408163
+Execution time: 8.72 seconds
+============================================================
+
+============================================================
+Date: 2026-12-02 17:20:42
+Problem: Beginner
+Population size: 50
+Generations: 50
+Crossover probability: 0.9
+Mutation probability: 0.25
+Mutation sigma: 0.15
+Tournament size: 3
+Elitism: 1
+Search scale: 0.4
+Seed: 42
+Problem name: Beginner
+Best fitness: -0.1111111111
+Execution time: 8.45 seconds
+============================================================
+
+============================================================
+Date: 2026-12-02 17:21:13
+Problem: Beginner
+Population size: 50
+Generations: 50
+Crossover probability: 0.9
+Mutation probability: 0.25
+Mutation sigma: 0.2
+Tournament size: 3
+Elitism: 1
+Search scale: 0.4
+Seed: 42
+Problem name: Beginner
+Best fitness: -0.0884353741
+Execution time: 10.44 seconds
+============================================================
+
+============================================================
+Date: 2026-12-02 17:22:43
+Problem: Beginner
+Population size: 50
+Generations: 50
+Crossover probability: 0.9
+Mutation probability: 0.25
+Mutation sigma: 0.1
+Tournament size: 3
+Elitism: 1
+Search scale: 0.4
+Seed: 42
+Problem name: Beginner
+Best fitness: -0.1201814059
+Execution time: 8.62 seconds
+============================================================
+
+============================================================
+Date: 2026-12-02 17:23:14
+Problem: Beginner
+Population size: 75
+Generations: 50
+Crossover probability: 0.9
+Mutation probability: 0.25
+Mutation sigma: 0.1
+Tournament size: 3
+Elitism: 1
+Search scale: 0.4
+Seed: 42
+Problem name: Beginner
+Best fitness: -0.1020408163
+Execution time: 10.41 seconds
+============================================================
+
+============================================================
+Date: 2026-12-02 17:23:45
+Problem: Beginner
+Population size: 100
+Generations: 50
+Crossover probability: 0.9
+Mutation probability: 0.25
+Mutation sigma: 0.1
+Tournament size: 3
+Elitism: 1
+Search scale: 0.4
+Seed: 42
+Problem name: Beginner
+Best fitness: -0.1020408163
+Execution time: 13.98 seconds
+============================================================
+
+============================================================
+Date: 2026-12-02 19:52:04
+Problem: Beginner
+Population size: 100
+Generations: 25
+Crossover probability: 0.9
+Mutation probability: 0.25
+Mutation sigma: 0.1
+Tournament size: 3
+Elitism: 1
+Search scale: 0.4
+Seed: 42
+Problem name: Beginner
+Best fitness: -0.0793650794
+Execution time: 9.07 seconds
+============================================================
+
+============================================================
+Date: 2026-12-02 19:53:01
+Problem: Beginner
+Population size: 100
+Generations: 75
+Crossover probability: 0.9
+Mutation probability: 0.25
+Mutation sigma: 0.1
+Tournament size: 3
+Elitism: 1
+Search scale: 0.4
+Seed: 42
+Problem name: Beginner
+Best fitness: -0.1020408163
+Execution time: 42.97 seconds
+============================================================
+
+============================================================
+Date: 2026-12-02 19:53:52
+Problem: Beginner
+Population size: 50
+Generations: 25
+Crossover probability: 0.9
+Mutation probability: 0.25
+Mutation sigma: 0.1
+Tournament size: 3
+Elitism: 1
+Search scale: 0.4
+Seed: 42
+Problem name: Beginner
+Best fitness: -0.0975056689
+Execution time: 5.47 seconds
+============================================================
+
+============================================================
+Date: 2026-12-02 19:54:20
+Problem: Beginner
+Population size: 50
+Generations: 75
+Crossover probability: 0.9
+Mutation probability: 0.25
+Mutation sigma: 0.1
+Tournament size: 3
+Elitism: 1
+Search scale: 0.4
+Seed: 42
+Problem name: Beginner
+Best fitness: -0.1201814059
+Execution time: 14.06 seconds
+============================================================
+
+============================================================
+Date: 2026-12-02 19:54:51
+Problem: Beginner
+Population size: 50
+Generations: 100
+Crossover probability: 0.9
+Mutation probability: 0.25
+Mutation sigma: 0.1
+Tournament size: 3
+Elitism: 1
+Search scale: 0.4
+Seed: 42
+Problem name: Beginner
+Best fitness: -0.1201814059
+Execution time: 17.07 seconds
+============================================================
+
+============================================================
+Date: 2026-12-02 19:56:10
+Problem: Beginner
+Population size: 50
+Generations: 50
+Crossover probability: 0.9
+Mutation probability: 0.25
+Mutation sigma: 0.1
+Tournament size: 2
+Elitism: 1
+Search scale: 0.4
+Seed: 42
+Problem name: Beginner
+Best fitness: -0.0884353741
+Execution time: 10.71 seconds
+============================================================
+
+============================================================
+Date: 2026-12-02 19:56:33
+Problem: Beginner
+Population size: 50
+Generations: 50
+Crossover probability: 0.9
+Mutation probability: 0.25
+Mutation sigma: 0.1
+Tournament size: 4
+Elitism: 1
+Search scale: 0.4
+Seed: 42
+Problem name: Beginner
+Best fitness: -0.1065759637
+Execution time: 9.56 seconds
+============================================================
+
+============================================================
+Date: 2026-12-02 19:56:53
+Problem: Beginner
+Population size: 50
+Generations: 50
+Crossover probability: 0.9
+Mutation probability: 0.25
+Mutation sigma: 0.1
+Tournament size: 5
+Elitism: 1
+Search scale: 0.4
+Seed: 42
+Problem name: Beginner
+Best fitness: -0.1156462585
+Execution time: 8.83 seconds
+============================================================
+
+============================================================
+Date: 2026-12-02 19:57:20
+Problem: Beginner
+Population size: 50
+Generations: 50
+Crossover probability: 0.9
+Mutation probability: 0.25
+Mutation sigma: 0.1
+Tournament size: 3
+Elitism: 1
+Search scale: 0.4
+Seed: 42
+Problem name: Beginner
+Best fitness: -0.1201814059
+Execution time: 9.21 seconds
+============================================================
+
+============================================================
+Date: 2026-12-02 19:59:10
+Problem: Beginner
+Population size: 50
+Generations: 50
+Crossover probability: 0.9
+Mutation probability: 0.25
+Mutation sigma: 0.1
+Tournament size: 3
+Elitism: 0
+Search scale: 0.4
+Seed: 42
+Problem name: Beginner
+Best fitness: -0.0929705215
+Execution time: 11.08 seconds
+============================================================
+
+============================================================
+Date: 2026-12-02 19:59:32
+Problem: Beginner
+Population size: 50
+Generations: 50
+Crossover probability: 0.9
+Mutation probability: 0.25
+Mutation sigma: 0.1
+Tournament size: 3
+Elitism: 2
+Search scale: 0.4
+Seed: 42
+Problem name: Beginner
+Best fitness: -0.1020408163
+Execution time: 9.40 seconds
+============================================================
+
+============================================================
+Date: 2026-12-02 20:00:12
+Problem: Beginner
+Population size: 50
+Generations: 50
+Crossover probability: 0.9
+Mutation probability: 0.25
+Mutation sigma: 0.1
+Tournament size: 3
+Elitism: 3
+Search scale: 0.4
+Seed: 42
+Problem name: Beginner
+Best fitness: -0.1111111111
+Execution time: 9.90 seconds
+============================================================
+
+============================================================
+Date: 2026-12-02 20:01:59
+Problem: Beginner
+Population size: 50
+Generations: 50
+Crossover probability: 0.9
+Mutation probability: 0.25
+Mutation sigma: 0.1
+Tournament size: 3
+Elitism: 1
+Search scale: 0.4
+Seed: 42
+Problem name: Beginner
+Best fitness: -0.1201814059
+Execution time: 15.30 seconds
+============================================================

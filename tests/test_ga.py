@@ -8,6 +8,7 @@ from src.optimization.solver_ga import (
     gaussian_mutation,
     run_ga
 )
+from src.utils.visualization import plot_convergence
 import numpy as np
 
 
@@ -142,17 +143,19 @@ print("Mutation: OK")
 
 print("\nTEST 10: Run Genetic Algorithm")
 
+generations=50
 best_solution, best_fitness, history = run_ga(
     udp,
-    pop_size=10,
-    generations=10,
+    pop_size=50,
+    generations=generations,
     crossover_prob=0.9,
-    mutation_prob=0.15,
-    mutation_sigma=0.05,
+    mutation_prob=0.25,
+    mutation_sigma=0.10,
     tournament_size=3,
     elitism=1,
-    search_scale=0.1,
-    seed=42
+    search_scale=0.4,
+    seed=42,
+    problem_name="Beginner"
 )
 
 print("Best fitness:", best_fitness)
@@ -161,12 +164,15 @@ print("History length:", len(history))
 
 assert len(best_solution) == 30
 assert np.isfinite(best_fitness)
-assert len(history) == 11
+assert len(history) == generations + 1
 assert all(
     history[i + 1] <= history[i]
     for i in range(len(history) - 1)
 )
-
 print("Run GA: OK")
+
+print("\nTEST 11: GA Convergence Visualization")
+plot_convergence(history)
+
 print("\nTE GJITHA TESTET KALUAN!")
 

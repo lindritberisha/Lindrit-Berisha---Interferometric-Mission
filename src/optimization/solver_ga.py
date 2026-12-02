@@ -1,5 +1,7 @@
 import numpy as np
-
+from datetime import datetime
+from pathlib import Path
+import time
 
 def initialize_population(lower_bounds, upper_bounds, pop_size, seed=None):
     """
@@ -122,6 +124,24 @@ def gaussian_mutation(
 
     return mutated
 
+def save_results(
+    best_fitness,
+    execution_time,
+    parameters,
+    log_file="results.log"
+):
+    log_path = Path(log_file)
+
+    with log_path.open("a", encoding="utf-8") as file:
+        file.write("\n" + "=" * 60 + "\n")
+        file.write(f"Date: {datetime.now().strftime('%Y-%m-%d %H:%M:%S')}\n")
+
+        for key, value in parameters.items():
+            file.write(f"{key}: {value}\n")
+
+        file.write(f"Best fitness: {best_fitness:.10f}\n")
+        file.write(f"Execution time: {execution_time:.2f} seconds\n")
+        file.write("=" * 60 + "\n")
 
 def run_ga(
     udp,
@@ -133,8 +153,10 @@ def run_ga(
     tournament_size=3,
     elitism=1,
     search_scale=0.1,
-    seed=None
+    seed=None,
+    problem_name="Beginner"
 ):
+    start_time = time.time()
     if pop_size < 2:
         raise ValueError("pop_size duhet te jete se paku 2.")
     if generations < 1:
@@ -232,5 +254,23 @@ def run_ga(
             f"Generation {generation + 1}/{generations} | "
             f"Best fitness: {best_fitness:.10f}"
         )
+
+    execution_time = time.time() - start_time
+
+    parameters = {
+        "Problem": problem_name,
+        "Population size": pop_size,
+        "Generations": generations,
+        "Crossover probability": crossover_prob,
+        "Mutation probability": mutation_prob,
+        "Mutation sigma": mutation_sigma,
+        "Tournament size": tournament_size,
+        "Elitism": elitism,
+        "Search scale": search_scale,
+        "Seed": seed,
+        "Problem name": problem_name
+    }
+
+    save_results(best_fitness, execution_time, parameters)
 
     return best_individual, best_fitness, history
