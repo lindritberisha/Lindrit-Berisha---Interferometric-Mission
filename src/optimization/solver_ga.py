@@ -51,3 +51,73 @@ def get_best_individual(population, fitness_values):
     best_fitness = fitness_values[best_index]
 
     return best_individual, best_fitness
+
+
+def tournament_selection(population, fitness_values, tournament_size=3, rng=None):
+    """
+    Zgjedh nje individ permes Tournament Selection.
+    Fitness me i vogel eshte me i mire.
+    """
+    if rng is None:
+        rng = np.random.default_rng()
+
+    indices = rng.choice(
+        len(population),
+        size=tournament_size,
+        replace=False
+    )
+
+    winner_index = indices[np.argmin(fitness_values[indices])]
+
+    return population[winner_index].copy()
+
+
+def arithmetic_crossover(parent1, parent2, crossover_prob=0.9, rng=None):
+    """
+    Krijon dy pasardhes permes Arithmetic Crossover.
+    """
+    if rng is None:
+        rng = np.random.default_rng()
+
+    child1 = parent1.copy()
+    child2 = parent2.copy()
+
+    if rng.random() < crossover_prob:
+        alpha = rng.random(len(parent1))
+
+        child1 = alpha * parent1 + (1 - alpha) * parent2
+        child2 = alpha * parent2 + (1 - alpha) * parent1
+
+    return child1, child2
+
+
+def gaussian_mutation(
+    individual,
+    lower_bounds,
+    upper_bounds,
+    mutation_prob=0.15,
+    mutation_sigma=0.05,
+    rng=None
+):
+    """
+    Aplikon Gaussian Mutation dhe respekton kufijte e variablave.
+    """
+    if rng is None:
+        rng = np.random.default_rng()
+
+    mutated = individual.copy()
+
+    ranges = upper_bounds - lower_bounds
+    mask = rng.random(len(mutated)) < mutation_prob
+
+    noise = rng.normal(
+        loc=0.0,
+        scale=mutation_sigma * ranges,
+        size=len(mutated)
+    )
+
+    mutated[mask] += noise[mask]
+
+    mutated = np.clip(mutated, lower_bounds, upper_bounds)
+
+    return mutated

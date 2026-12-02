@@ -2,7 +2,10 @@ from src.evaluation.spoc_esa import (create_problem, propagate_formation)
 from src.optimization.solver_ga import (
     initialize_population,
     evaluate_population,
-    get_best_individual
+    get_best_individual,
+    tournament_selection,
+    arithmetic_crossover,
+    gaussian_mutation
 )
 import numpy as np
 
@@ -25,7 +28,7 @@ population = initialize_population(
 print("Population shape:", population.shape)
 assert population.shape == (10, 30)
 
-print("\nTEST 6: Kontrollimi i sateliteve pas propagimit")
+print("\nTEST 3: Kontrollimi i sateliteve pas propagimit")
 
 N = udp.n_sat
 
@@ -54,12 +57,12 @@ for name, individual in [
 
         print(f"Measurement {k + 1}: {np.sum(valid)}/{N} satellites")
 
-print("TEST 3: Kontrollimi i kufijve")
+print("TEST 4: Kontrollimi i kufijve")
 
 assert (population >= lower).all()
 assert (population <= upper).all()
 
-print("TEST 4: Vleresimi i popullates")
+print("TEST 5: Vleresimi i popullates")
 
 fitness_values = evaluate_population(udp, population)
 
@@ -70,7 +73,7 @@ print("Unique fitness values:", np.unique(fitness_values))
 print("Fitness values:", fitness_values)
 assert len(fitness_values) == 10
 
-print("TEST 5: Gjetja e individit me te mire")
+print("TEST 6: Gjetja e individit me te mire")
 
 best_individual, best_fitness = get_best_individual(
     population,
@@ -79,5 +82,61 @@ best_individual, best_fitness = get_best_individual(
 
 print("Best fitness:", best_fitness)
 assert best_individual.shape == (30,)
+
+
+print("\nTEST 7: Tournament Selection")
+
+rng = np.random.default_rng(42)
+
+parent = tournament_selection(
+    population,
+    fitness_values,
+    tournament_size=3,
+    rng=rng
+)
+
+assert parent.shape == (30,)
+assert any(np.array_equal(parent, ind) for ind in population)
+
+print("Tournament Selection: OK")
+
+
+print("\nTEST 8: Arithmetic Crossover")
+
+parent1 = population[0]
+parent2 = population[1]
+
+child1, child2 = arithmetic_crossover(
+    parent1,
+    parent2,
+    crossover_prob=1.0,
+    rng=rng
+)
+
+assert child1.shape == (30,)
+assert child2.shape == (30,)
+
+assert np.allclose(child1 + child2, parent1 + parent2)
+
+print("Crossover: OK")
+
+
+print("\nTEST 9: Gaussian Mutation")
+
+mutated = gaussian_mutation(
+    child1,
+    np.maximum(lower, -0.1),
+    np.minimum(upper, 0.1),
+    mutation_prob=1.0,
+    mutation_sigma=0.05,
+    rng=rng
+)
+
+assert mutated.shape == (30,)
+assert np.all(mutated >= np.maximum(lower, -0.1))
+assert np.all(mutated <= np.minimum(upper, 0.1))
+
+print("Mutation: OK")
+
 
 print("\nTE GJITHA TESTET KALUAN!")
