@@ -14,7 +14,7 @@ import numpy as np
 
 print("TEST 1: Krijimi i evaluatorit")
 
-LEVEL = "intermediate"
+LEVEL = "hard"
 
 GA_CONFIGS = {
     "beginner": {
@@ -38,6 +38,18 @@ GA_CONFIGS = {
         "tournament_size": 5,
         "elitism": 1,
         "search_scale": 0.5,
+        "seed": 42
+    },
+
+    "hard": {
+        "pop_size": 50,
+        "generations": 150,
+        "crossover_prob": 0.8,
+        "mutation_prob": 0.25,
+        "mutation_sigma": 0.05,
+        "tournament_size": 5,
+        "elitism": 1,
+        "search_scale": 0.4,
         "seed": 42
     }
 }
