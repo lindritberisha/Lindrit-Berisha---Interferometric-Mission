@@ -50,7 +50,7 @@ GA_CONFIGS = {
         "tournament_size": 5,
         "elitism": 1,
         "search_scale": 0.4,
-        "seed": 42
+        "seed": 25
     }
 }
 

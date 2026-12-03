@@ -373,7 +373,7 @@ class orbital_golomb_array:
         if plotting:
             fig = plt.figure(figsize=figsize)
             gs = fig.add_gridspec(2, self.n_meas * 3, hspace=0.02, wspace=0.02)
-            fig.suptitle('Placement of satellites (red squares) with respect to mothership (M)\nAutocorrelation matrix and corresponding fill factors.', fontsize=16, fontweight='bold', y=1.05)
+            fig.suptitle("Satellite Formation and Autocorrelation Analysis", fontsize=16, fontweight='bold', y=0.98)
             plt.axis("off")
             axs = gs.subplots(sharex=False, sharey=False)
             axs = axs.ravel()
@@ -430,11 +430,11 @@ class orbital_golomb_array:
                 axs[k * self.n_meas].set_ylim(-0.5, self.grid_size - 0.5)
                 axs[k * self.n_meas].axis("off")
                 if k == 0:
-                    axs[k * self.n_meas].set_title(f"1st measurement\nt = 0\nXY plane\n{int(np.sum(xy))} satellites remaining !", color="black")
+                    axs[k * self.n_meas].set_title(f"M1\nt = 0\nXY plane\n{int(np.sum(xy))} satellites", color="black")
                 elif k == 1:
-                    axs[k * self.n_meas].set_title(f"2nd measurement\nt = 1 period\nXY plane\n{int(np.sum(xy))} satellites remaining !", color="black")
+                    axs[k * self.n_meas].set_title(f"M2\nt = 1 period\nXY plane\n{int(np.sum(xy))} satellites", color="black")
                 else:
-                    axs[k * self.n_meas].set_title(f"3rd measurement\nt = 2 periods\nXY plane\n{int(np.sum(xy))} satellites remaining !", color="black")
+                    axs[k * self.n_meas].set_title(f"M3\nt = 2 periods\nXY plane\n{int(np.sum(xy))} satellites", color="black")
 
 
                 # On the second row we plot the autocorrelated Golomb Grids
@@ -442,11 +442,11 @@ class orbital_golomb_array:
                 axs[k * self.n_meas + 3 * self.n_meas].grid(False)
                 axs[k * self.n_meas + 3 * self.n_meas].axis("off")
                 if k == 0:
-                    axs[k * self.n_meas + 3 * self.n_meas].set_title(f"fill factor = {f1:1.6f}", color="red")
+                    axs[k * self.n_meas + 3 * self.n_meas].set_title(f"FF = {f1:.4f}", color="red")
                 elif k == 1:
-                    axs[k * self.n_meas + 3 * self.n_meas].set_title(f"fill factor = {f1:1.6f}", color="red")
+                    axs[k * self.n_meas + 3 * self.n_meas].set_title(f"FF = {f1:.4f}", color="red")
                 else:
-                    axs[k * self.n_meas + 3 * self.n_meas].set_title(f"fill factor = {f1:1.6f}", color="red")
+                    axs[k * self.n_meas + 3 * self.n_meas].set_title(f"FF = {f1:.4f}", color="red")
 
                 # XZ
                 # On the first row we plot the Golomb Grids
@@ -458,22 +458,22 @@ class orbital_golomb_array:
                 axs[k * self.n_meas + 1].set_ylim(-0.5, self.grid_size - 0.5)
                 axs[k * self.n_meas + 1].axis("off")
                 if k == 0:
-                    axs[k * self.n_meas + 1].set_title(f"1st measurement\nt = 0\nXZ plane\n{int(np.sum(xz))} satellites remaining !", color="black")
+                    axs[k * self.n_meas + 1].set_title(f"M1\nt = 0\nXZ plane\n{int(np.sum(xz))} satellites", color="black")
                 elif k == 1:
-                    axs[k * self.n_meas + 1].set_title(f"2nd measurement\nt = 1 period\nXZ plane\n{int(np.sum(xz))} satellites remaining !", color="black")
+                    axs[k * self.n_meas + 1].set_title(f"M2\nt = 1 period\nXZ plane\n{int(np.sum(xz))} satellites", color="black")
                 else:
-                    axs[k * self.n_meas + 1].set_title(f"3rd measurement\nt = 2 periods\nXZ plane\n{int(np.sum(xz))} satellites remaining !", color="black")
+                    axs[k * self.n_meas + 1].set_title(f"M3\nt = 2 periods\nXZ plane\n{int(np.sum(xz))} satellites", color="black")
 
                 # On the secnd raw we plot the autocorrelated Golomb Grids
                 axs[k * self.n_meas + 1 + 3 * self.n_meas].imshow(xzC, cmap=cm.jet, interpolation="nearest", origin='lower')
                 axs[k * self.n_meas + 1 + 3 * self.n_meas].grid(False)
                 axs[k * self.n_meas + 1 + 3 * self.n_meas].axis("off")
                 if k == 0:
-                    axs[k * self.n_meas + 1 + 3 * self.n_meas].set_title(f"fill factor = {f2:1.6f}", color="red")
+                    axs[k * self.n_meas + 1 + 3 * self.n_meas].set_title(f"FF = {f2:.4f}", color="red")
                 elif k == 1:
-                    axs[k * self.n_meas + 1 + 3 * self.n_meas].set_title(f"fill factor = {f2:1.6f}", color="red")
+                    axs[k * self.n_meas + 1 + 3 * self.n_meas].set_title(f"FF = {f2:.4f}", color="red")
                 else:
-                    axs[k * self.n_meas + 1 + 3 * self.n_meas].set_title(f"fill factor = {f2:1.6f}", color="red")
+                    axs[k * self.n_meas + 1 + 3 * self.n_meas].set_title(f"FF = {f2:.4f}", color="red")
 
                 # XZ
                 # On the first raw we plot the Golomb Grids
@@ -486,22 +486,46 @@ class orbital_golomb_array:
                 axs[k * self.n_meas + 2].axis("off")
 
                 if k == 0:
-                    axs[k * self.n_meas + 2].set_title(f"1st measurement\nt = 0\nYZ plane\n{int(np.sum(yz))} satellites remaining !", color="black")
+                    axs[k * self.n_meas + 2].set_title(f"M1\nt = 0\nYZ plane\n{int(np.sum(yz))} satellites", color="black")
                 elif k == 1:
-                    axs[k * self.n_meas + 2].set_title(f"2nd measurement\nt = 1 period\nYZ plane\n{int(np.sum(yz))} satellites remaining !", color="black")
+                    axs[k * self.n_meas + 2].set_title(f"M2\nt = 1 period\nYZ plane\n{int(np.sum(yz))} satellites", color="black")
                 else:
-                    axs[k * self.n_meas + 2].set_title(f"3rd measurement\nt = 2 periods\nYZ plane\n{int(np.sum(yz))} satellites remaining !", color="black")
+                    axs[k * self.n_meas + 2].set_title(f"M3\nt = 2 periods\nYZ plane\n{int(np.sum(yz))} satellites", color="black")
 
                 # On the secnd raw we plot the autocorrelated Golomb Grids
                 axs[k * self.n_meas + 2 + 3 * self.n_meas].imshow(yzC, cmap=cm.jet, interpolation="nearest", origin='lower')
                 axs[k * self.n_meas + 2 + 3 * self.n_meas].grid(False)
                 axs[k * self.n_meas + 2 + 3 * self.n_meas].axis("off")
                 if k == 0:
-                    axs[k * self.n_meas + 2 + 3 * self.n_meas].set_title(f"fill factor = {f3:1.6f}", color="red")
+                    axs[k * self.n_meas + 2 + 3 * self.n_meas].set_title(f"FF = {f3:.4f}", color="red")
                 elif k == 1:
-                    axs[k * self.n_meas + 2 + 3 * self.n_meas].set_title(f"fill factor = {f3:1.6f}", color="red")
+                    axs[k * self.n_meas + 2 + 3 * self.n_meas].set_title(f"FF = {f3:.4f}", color="red")
                 else:
-                    axs[k * self.n_meas + 2 + 3 * self.n_meas].set_title(f"fill factor = {f3:1.6f}", color="red")
+                    axs[k * self.n_meas + 2 + 3 * self.n_meas].set_title(f"FF = {f3:.4f}", color="red")
+
+        if plotting:
+            plt.tight_layout()
+            plt.savefig("plots/hard_satellite_configuration.png", dpi=300)
+            plt.show()
+        if plotting:
+            for ax in axs:
+                ax.title.set_fontsize(9)
+                ax.title.set_pad(8)
+
+            fig.subplots_adjust(
+                left=0.02,
+                right=0.98,
+                bottom=0.05,
+                top=0.88,
+                wspace=0.12,
+                hspace=0.45
+            )
+
+            fig.savefig(
+                "plots/hard_satellite_configuration.png",
+                dpi=300,
+                bbox_inches="tight"
+            )
 
         return [-min(fill_factor)] # Return worst of all three observations
 

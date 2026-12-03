@@ -1324,3 +1324,207 @@ Problem name: Hard
 Best fitness: -0.3254015467
 Execution time: 32.25 seconds
 ============================================================
+
+============================================================
+Date: 2026-12-03 20:07:34
+Problem: Hard
+Population size: 50
+Generations: 150
+Crossover probability: 0.8
+Mutation probability: 0.25
+Mutation sigma: 0.05
+Tournament size: 5
+Elitism: 1
+Search scale: 0.4
+Seed: 1
+Problem name: Hard
+Best fitness: -0.3182629387
+Execution time: 44.79 seconds
+============================================================
+
+============================================================
+Date: 2026-12-03 20:07:57
+Problem: Hard
+Population size: 50
+Generations: 150
+Crossover probability: 0.8
+Mutation probability: 0.25
+Mutation sigma: 0.05
+Tournament size: 5
+Elitism: 1
+Search scale: 0.4
+Seed: 10
+Problem name: Hard
+Best fitness: -0.3254015467
+Execution time: 50.23 seconds
+============================================================
+
+============================================================
+Date: 2026-12-03 20:08:20
+Problem: Hard
+Population size: 50
+Generations: 150
+Crossover probability: 0.8
+Mutation probability: 0.25
+Mutation sigma: 0.05
+Tournament size: 5
+Elitism: 1
+Search scale: 0.4
+Seed: 25
+Problem name: Hard
+Best fitness: -0.3265913147
+Execution time: 50.38 seconds
+============================================================
+
+============================================================
+Date: 2026-12-03 20:08:31
+Problem: Hard
+Population size: 50
+Generations: 150
+Crossover probability: 0.8
+Mutation probability: 0.25
+Mutation sigma: 0.05
+Tournament size: 5
+Elitism: 1
+Search scale: 0.4
+Seed: 100
+Problem name: Hard
+Best fitness: -0.3146936347
+Execution time: 44.10 seconds
+============================================================
+
+============================================================
+Date: 2026-12-03 20:15:35
+Problem: Hard
+Population size: 50
+Generations: 150
+Crossover probability: 0.8
+Mutation probability: 0.25
+Mutation sigma: 0.05
+Tournament size: 5
+Elitism: 1
+Search scale: 0.4
+Seed: 42
+Problem name: Hard
+Best fitness: -0.3254015467
+Execution time: 34.21 seconds
+============================================================
+
+============================================================
+Date: 2026-12-03 20:21:08
+Problem: Hard
+Population size: 50
+Generations: 150
+Crossover probability: 0.8
+Mutation probability: 0.25
+Mutation sigma: 0.05
+Tournament size: 5
+Elitism: 1
+Search scale: 0.4
+Seed: 42
+Problem name: Hard
+Best fitness: -0.3254015467
+Execution time: 33.54 seconds
+============================================================
+
+============================================================
+Date: 2026-12-03 20:25:49
+Problem: Hard
+Population size: 50
+Generations: 150
+Crossover probability: 0.8
+Mutation probability: 0.25
+Mutation sigma: 0.05
+Tournament size: 5
+Elitism: 1
+Search scale: 0.4
+Seed: 42
+Problem name: Hard
+Best fitness: -0.3254015467
+Execution time: 34.55 seconds
+============================================================
+
+============================================================
+Date: 2026-12-03 20:31:16
+Problem: Hard
+Population size: 50
+Generations: 150
+Crossover probability: 0.8
+Mutation probability: 0.25
+Mutation sigma: 0.05
+Tournament size: 5
+Elitism: 1
+Search scale: 0.4
+Seed: 42
+Problem name: Hard
+Best fitness: -0.3254015467
+Execution time: 35.21 seconds
+============================================================
+
+============================================================
+Date: 2026-12-03 20:35:40
+Problem: Hard
+Population size: 50
+Generations: 150
+Crossover probability: 0.8
+Mutation probability: 0.25
+Mutation sigma: 0.05
+Tournament size: 5
+Elitism: 1
+Search scale: 0.4
+Seed: 42
+Problem name: Hard
+Best fitness: -0.3254015467
+Execution time: 46.87 seconds
+============================================================
+
+============================================================
+Date: 2026-12-03 20:36:57
+Problem: Hard
+Population size: 50
+Generations: 150
+Crossover probability: 0.8
+Mutation probability: 0.25
+Mutation sigma: 0.05
+Tournament size: 5
+Elitism: 1
+Search scale: 0.4
+Seed: 42
+Problem name: Hard
+Best fitness: -0.3254015467
+Execution time: 46.41 seconds
+============================================================
+
+============================================================
+Date: 2026-12-03 20:42:40
+Problem: Hard
+Population size: 50
+Generations: 150
+Crossover probability: 0.8
+Mutation probability: 0.25
+Mutation sigma: 0.05
+Tournament size: 5
+Elitism: 1
+Search scale: 0.4
+Seed: 42
+Problem name: Hard
+Best fitness: -0.3254015467
+Execution time: 34.67 seconds
+============================================================
+
+============================================================
+Date: 2026-12-03 20:44:11
+Problem: Hard
+Population size: 50
+Generations: 150
+Crossover probability: 0.8
+Mutation probability: 0.25
+Mutation sigma: 0.05
+Tournament size: 5
+Elitism: 1
+Search scale: 0.4
+Seed: 42
+Problem name: Hard
+Best fitness: -0.3254015467
+Execution time: 34.68 seconds
+============================================================
