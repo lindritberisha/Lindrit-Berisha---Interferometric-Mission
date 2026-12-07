@@ -510,7 +510,7 @@ class orbital_golomb_array:
         if plotting:
             for ax in axs:
                 ax.title.set_fontsize(9)
-                ax.title.set_pad(8)
+                ax.set_title(ax.get_title(), pad=8)
 
             fig.subplots_adjust(
                 left=0.02,

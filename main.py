@@ -89,6 +89,15 @@ def main():
     print("\nVisualizing best solution...")
     udp.plot(best_solution, figsize=(27, 10))
 
+    print("\nSimulating image reconstruction...")
+
+    udp.plot_simulated_reconstruction(
+        best_solution,
+        M=100,
+        grid_size=256,
+        image_path="data/nebula.jpg"
+    )
+
 
 if __name__ == "__main__":
     main()
