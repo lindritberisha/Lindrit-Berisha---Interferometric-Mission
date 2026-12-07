@@ -186,7 +186,7 @@ print("Mutation: OK")
 
 print("\nTEST 10: Run Genetic Algorithm")
 
-generations=100
+generations=150
 best_solution, best_fitness, history = run_ga(
     udp,
     **config,

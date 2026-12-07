@@ -4,3 +4,5 @@ numpy
 matplotlib
 pandas
 notebook
+scipy
+Pillow
