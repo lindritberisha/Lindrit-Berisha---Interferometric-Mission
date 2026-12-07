@@ -15,7 +15,11 @@ The project supports three difficulty levels:
 ## Project Structure
 
 ```text
+
 Lindrit-Berisha---Interferometric-Mission/
+│
+├── .vscode/
+│   └── settings.json
 │
 ├── data/
 │   ├── nebula.jpg
@@ -35,6 +39,7 @@ Lindrit-Berisha---Interferometric-Mission/
 │
 ├── results/
 │   ├── best_solution_hard.npy
+│   │
 │   └── kaggle/
 │       ├── best_history_intermediate_kaggle.npy
 │       ├── best_solution_intermediate_kaggle.npy
@@ -44,8 +49,10 @@ Lindrit-Berisha---Interferometric-Mission/
 ├── src/
 │   ├── evaluation/
 │   │   └── spoc_esa.py
+│   │
 │   ├── optimization/
 │   │   └── solver_ga.py
+│   │
 │   └── utils/
 │       └── visualization.py
 │
@@ -53,9 +60,13 @@ Lindrit-Berisha---Interferometric-Mission/
 │   ├── test_evaluator.py
 │   └── test_ga.py
 │
+├── .gitignore
 ├── main.py
+├── pytest.ini
+├── README.md
 ├── requirements.txt
-└── README.md
+└── results.log
+
 ```
 
 ## Methodology
@@ -153,6 +164,21 @@ Additional experiments were conducted in Kaggle to evaluate the Intermediate con
 
 The experiments and their convergence behavior are documented in the Kaggle notebook and the `results/kaggle/` directory.
 
+
+### Hard Optimization Results
+
+The Hard configuration was evaluated locally using 40 satellites and 150 generations.
+
+| Seed | Best Fitness |
+|---:|---:|
+| 42 | -0.3254015467 |
+| 25 | **-0.3265913147** |
+
+The best recorded Hard result was **-0.3265913147** using seed 25.
+
+The default configuration in `main.py` uses seed 42.
+
+
 ## Visualizations
 
 The project includes:
@@ -161,6 +187,28 @@ The project includes:
 - Optimized satellite configuration.
 - Image reconstruction visualizations across the XY, XZ and YZ planes.
 - Intermediate-level fitness comparison across random seeds.
+
+
+## Running Tests
+
+The project includes automated tests for the evaluator and Genetic Algorithm components.
+
+Run all tests using:
+
+```bash
+python -m pytest -v
+```
+
+The tests cover:
+
+- Evaluator initialization and fitness calculation.
+- Satellite and variable dimensions.
+- Population initialization and evaluation.
+- Tournament selection.
+- Arithmetic crossover.
+- Gaussian mutation.
+- Genetic Algorithm execution and convergence history.
+
 
 ## Technologies
 

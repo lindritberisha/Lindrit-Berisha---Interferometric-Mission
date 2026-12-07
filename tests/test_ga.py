@@ -122,8 +122,18 @@ def test_gaussian_mutation(population, bounds):
     assert np.all(child <= np.minimum(upper, 0.1))
 
 
-def test_run_ga(problem):
-    best_solution, best_fitness, history = run_ga(
+
+def test_run_ga(problem, monkeypatch):
+    from src.optimization import solver_ga
+
+    # Prevent test execution from modifying results.log
+    monkeypatch.setattr(
+        solver_ga,
+        "save_results",
+        lambda *args, **kwargs: None
+    )
+
+    best_solution, best_fitness, history = solver_ga.run_ga(
         problem,
         pop_size=10,
         generations=3,
@@ -145,3 +155,4 @@ def test_run_ga(problem):
         history[i + 1] <= history[i]
         for i in range(len(history) - 1)
     )
+

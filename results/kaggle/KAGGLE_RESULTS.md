@@ -1,3 +1,4 @@
+
 # Kaggle Experiment Results – Intermediate
 
 ## Configuration
@@ -18,7 +19,11 @@
 
 | Seed | Best fitness | Execution time (s) |
 |---:|---:|---:|
-| 1 | -0.2468768590 | 15.82 |\n| 10 | -0.2682926829 | 15.48 |\n| 25 | -0.2444973230 | 15.89 |\n| 42 | -0.2932778108 | 15.43 |\n| 100 | -0.2456870910 | 15.58 |\n
+| 1 | -0.2468768590 | 15.82 |
+| 10 | -0.2682926829 | 15.48 |
+| 25 | -0.2444973230 | 15.89 |
+| 42 | -0.2932778108 | 15.43 |
+| 100 | -0.2456870910 | 15.58 |
 
 ## Summary
 
@@ -35,9 +40,9 @@ Lower (more negative) fitness is better for the objective as implemented in this
 - `results/kaggle/intermediate_seed_experiments.csv`: results for all seeds
 - `results/kaggle/best_solution_intermediate_kaggle.npy`: best chromosome (seed 42)
 - `results/kaggle/best_history_intermediate_kaggle.npy`: convergence history for seed 42
-- `plots/kaggle/intermediate_fitness_by_seed.png`: comparison across seeds
-- `plots/kaggle/intermediate_best_convergence.png`: best-run convergence
+- `plots/intermediate_fitness_by_seed.png`: comparison across seeds
+- `plots/intermediate_best_convergence.png`: best-run convergence
 
-## Reproducibility note
+## Reproducibility Note
 
 These are the results recorded by the Kaggle notebook execution. Runtime and fitness may differ from local runs if source code, dependency versions, or execution environment differ.

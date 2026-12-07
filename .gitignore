@@ -16,3 +16,6 @@ env/
 # Operating system
 .DS_Store
 Thumbs.db
+
+# Pytest
+.pytest_cache/

@@ -6,3 +6,4 @@ pandas
 notebook
 scipy
 Pillow
+pytest
