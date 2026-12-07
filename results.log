@@ -1579,3 +1579,37 @@ Problem name: Hard
 Best fitness: -0.3254015467
 Execution time: 22.61 seconds
 ============================================================
+
+============================================================
+Date: 2026-12-07 15:15:16
+Problem: Hard
+Population size: 50
+Generations: 150
+Crossover probability: 0.8
+Mutation probability: 0.25
+Mutation sigma: 0.05
+Tournament size: 5
+Elitism: 1
+Search scale: 0.4
+Seed: 25
+Problem name: Hard
+Best fitness: -0.3265913147
+Execution time: 21.33 seconds
+============================================================
+
+============================================================
+Date: 2026-12-07 15:20:17
+Problem: Test
+Population size: 10
+Generations: 3
+Crossover probability: 0.9
+Mutation probability: 0.25
+Mutation sigma: 0.05
+Tournament size: 3
+Elitism: 1
+Search scale: 0.1
+Seed: 42
+Problem name: Test
+Best fitness: -0.0612244898
+Execution time: 0.12 seconds
+============================================================
